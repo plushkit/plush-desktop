@@ -1,0 +1,17 @@
+{
+  "engine": {
+    "command": ["node", "../plush-studio/mock/server.mjs"],
+    "port": 8188,
+    "readyTimeoutMs": 20000,
+    "healthPath": "/api/object_info"
+  },
+  "studio": {
+    "dir": null,
+    "port": 0
+  },
+  "window": {
+    "width": 1440,
+    "height": 900,
+    "background": "#0b0c10"
+  }
+}
